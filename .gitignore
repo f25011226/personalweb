@@ -1,0 +1,55 @@
+# ===== 系统与编辑器垃圾 =====
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+*.lnk
+
+# ===== 编辑器/IDE =====
+.vscode/
+.idea/
+*.swp
+*~
+
+# ===== 临时文件 =====
+*.tmp
+*.temp
+*.log
+*.bak
+~$*
+
+# ===== Windows 快捷方式与临时产物 =====
+*.stackdump
+*.obj
+*.o
+*.exe~
+*.dll~
+
+# ===== 依赖与缓存（按需保留）=====
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+target/
+
+# ===== 大文件与压缩包 =====
+# 单文件超过 100MB 的不要直接提交，GitHub 会拒绝或拖慢。
+# 需要存大文件时，单独放到网盘，仓库里只放链接。
+*.zip
+*.7z
+*.rar
+*.iso
+*.mp4
+*.mkv
+*.psd
+
+# ===== 敏感信息 =====
+.env
+.env.local
+*.key
+*.pem
+secrets.json
